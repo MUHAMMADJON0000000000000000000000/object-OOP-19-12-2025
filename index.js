@@ -332,3 +332,5 @@
 // let result = arr.map(num => num + 2);
 
 // console.log(result);
+let a = [2, 3, 3, 3, 4];
+console.log(a.length);
