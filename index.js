@@ -299,6 +299,30 @@
 // max = a.reduce((a, b) => (a > b ? a : b));//eng kattasini chiqarasdi
 // console.log(max);
 
-let a = ["Orang Banan"];
+// let a = ["Orang Banan"];
 
-console.log("Boshidan space olib tashlash", a.trimStart());
+// console.log("Boshidan space olib tashlash", a.trimStart());
+
+// let arr = ["orange", "apple", "banana"];
+
+// let result = arr.sort();
+
+// console.log(result);
+
+// let arr = [2, 4, 6];
+
+// let result = arr.every(num => num % 2 === 0);
+
+// console.log(result);
+// let str = "javascript";
+
+// let result = str.split("").reverse().join("");
+
+// console.log(result);
+// "
+
+// let arr = [1, 2, 3, 4];
+
+// let result = arr.map(num => num + 2);
+
+// console.log(result);
